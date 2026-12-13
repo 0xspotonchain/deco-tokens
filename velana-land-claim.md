@@ -57,3 +57,9 @@ was connected and no key/seed touched any website — the standing rule.
 - Script: `claim-velana-land.js` in this folder. ABI snapshot: `/tmp/velana-world-abi.json`
   (also live at https://velanachain.com/world/world-abi.json).
 - Faucet tx that funded this (10 VELA): `0x2f0483a6e69ca2af1439ca84839c04601856c5694f0ae45659333058ce089bd8`.
+
+## rent_out check + reprice 2026-12-13 ~06:54 GMT+7
+- Points: 280, rank #1/41 (#2 = 200), 10/11 tasks; rent_out (+30) only missing. Indexer complete, no Rented credit.
+- Plot 0 Luxury Kiosk listing was LIVE at 0.01 VELA/day (tx 0xbde43cda...8894, Dec 9), renter = zero address, never rented; tied cheapest with plot 130 (#2) also 0.01.
+- Repriced to **0.001 VELA/day** (unique cheapest, 10x under next) to attract a genuine renter: unlist 0x063cc2ef391160c8069c3214a7a927bf11c91339aeb7dad4a7dfc7c4aa573cbd, prepare 0xc9e1525188a679f222bf841360354c411d953e2abcff924a12960fd917435f0d, escrow 0xcdc72582fd3000c149fb446fa5807e758709e17a6f4a8b8eb22afe530659dd1d, listRent 0x05c7e945883086272f52c50684357d0d77254632cdbde47080c343dc9dc554a3 (block 87316), 1-7 days, verified in allRentals.
+- No self-rent/alt used. +30 completes only when another player rents (Rented event); then total 310.
