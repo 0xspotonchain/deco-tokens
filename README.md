@@ -136,4 +136,4 @@ Name service, soulbound name NFTs and SimpleAMM pools are modeled on our friend 
 
 ## Built with
 
-Built with [Muse](https://muse.ai) — deco's AI agent.
+Built with [Muse](https://muse.ai) — deco's AI agent. · [Muse](https://muse.ai) invite code 3TPA8I (enter in Muse Settings > Redeem referral code)
