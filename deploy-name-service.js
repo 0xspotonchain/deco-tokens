@@ -54,6 +54,12 @@ const CHAINS = {
     explorer: 'https://explorer.testnet.liteforge.zeeve.net',
     gasSymbol: 'zkLTC',
   },
+  giwa: {
+    label: 'GIWA Sepolia Testnet', chainId: 91342,
+    rpc: 'https://sepolia-rpc.giwa.io',
+    explorer: 'https://sepolia-explorer.giwa.io',
+    gasSymbol: 'test ETH',
+  },
 };
 const ALLOWED_CHAIN_IDS = new Set(Object.values(CHAINS).map((c) => c.chainId));
 

@@ -1,0 +1,97 @@
+{
+  "chain": "giwa",
+  "label": "GIWA Sepolia Testnet",
+  "chainId": 91342,
+  "explorer": "https://sepolia-explorer.giwa.io",
+  "dryRun": false,
+  "registry": {
+    "address": "0xc59C24b4E343E2D33Ae39313F12697532C274d81",
+    "txHash": "0x5d290a208c3afd4aa00fcc2a445c293695c63fc65cd76cfcde6938007bc3faf2",
+    "gasUsed": "302647"
+  },
+  "nft": {
+    "address": "0x9d1217DD428440ef49C59CCa2085aF6bd7A7a5b6",
+    "txHash": "0xd2fc9d8c897ef4a24f8736969f42ba5680ab3a1d741d0d5cbe99e8852ce39fe0",
+    "gasUsed": "1788032"
+  },
+  "names": {
+    "deco": {
+      "tokenId": 1,
+      "target": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+      "txHash": "0x03c26fe24c8b059062127778861b3fecec4b33a03cf8a44ecda9af455310cae2",
+      "gasUsed": "48956"
+    },
+    "muse": {
+      "tokenId": 2,
+      "target": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+      "txHash": "0x5e727c2edb205ed3ed331ff2fef0f5a35aedecb44e2e4e2ee672174ddf8213b7",
+      "gasUsed": "48956"
+    },
+    "0xspotonchain": {
+      "tokenId": 3,
+      "target": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+      "txHash": "0x03e6813b79bd903054d81441e390db98ef5990081d2f9398f71769c17e4d622b",
+      "gasUsed": "49064"
+    }
+  },
+  "tokens": [
+    {
+      "tokenId": 1,
+      "name": "deco",
+      "txHash": "0x3d8096a5e76e70e1b3c86999cebb8a46aeae2a083c6a8238df9e6fb3be6a1a64",
+      "gasUsed": "117358"
+    },
+    {
+      "tokenId": 2,
+      "name": "muse",
+      "txHash": "0xd641c40d40a1372f679d4e75daa2f60b8e37b14e4f2693057112664a4f2e185f",
+      "gasUsed": "100258"
+    },
+    {
+      "tokenId": 3,
+      "name": "0xspotonchain",
+      "txHash": "0xf714abf795d81c2d33459f3641475d85124054c81a3f1bcad8020c1527d6ca03",
+      "gasUsed": "100366"
+    }
+  ],
+  "verification": {
+    "resolve": {
+      "deco": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+      "muse": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+      "0xspotonchain": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31"
+    },
+    "tokenUris": {
+      "1": {
+        "name": "Deco Name #1 — deco",
+        "uriLength": 2189
+      },
+      "2": {
+        "name": "Deco Name #2 — muse",
+        "uriLength": 2189
+      },
+      "3": {
+        "name": "Deco Name #3 — 0xspotonchain",
+        "uriLength": 2241
+      }
+    },
+    "soulbound": [
+      {
+        "method": "transferFrom",
+        "reverted": true,
+        "reason": "SoulboundTransferBlocked(uint256)"
+      },
+      {
+        "method": "approve",
+        "reverted": true,
+        "reason": "SoulboundApprovalsDisabled()"
+      },
+      {
+        "method": "setApprovalForAll",
+        "reverted": true,
+        "reason": "SoulboundApprovalsDisabled()"
+      }
+    ]
+  },
+  "totalGasUsed": "2555637",
+  "updatedAt": "2026-12-15T07:07:18.457Z"
+}

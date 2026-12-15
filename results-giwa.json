@@ -1,0 +1,38 @@
+{
+  "chain": "giwa",
+  "chainId": 91342,
+  "explorer": "https://sepolia-explorer.giwa.io",
+  "deco": {
+    "address": "0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783",
+    "tx": "0xf5aecbdfa5f3f4d72ce62bd6dc4a5ec4a10f7c4aa065250f06193c03243b6d96"
+  },
+  "dnft": {
+    "address": "0xDf8A3BaAFffc5de3938bff1158584E841531BcbF",
+    "tx": "0x175b3dcd8dad682690f2bdbf6386112b0a78a1c2d808769d5badd9f83c4350b9"
+  },
+  "dnftMint": {
+    "tokenId": 1,
+    "tx": "0x2f103f6cdc952b4160deed88e08b01973c79544cb7f34c69f30e0ef9ef7001a6"
+  },
+  "amm": {
+    "address": "0xC543345A0bBDEc593910133bcC68F2E8e81F7EcC",
+    "tx": "0x60c865cfbf2bca043634b062ccbec3a56aee572c95f8211952444b2c4aad5359"
+  },
+  "seed": {
+    "deco": "10000",
+    "base": "0.001",
+    "tx": "0x50dcfcb160bba7e71b80e3c5a556da13d6fcb59be6d57554fb49ecddea0a9046"
+  },
+  "testRound": {
+    "buyTx": "0xa8dc981a9796a08d278ac588aab8e7ffc0961da988df20cf413cb0bd49a2b9e3",
+    "sellTx": "0x56e8c153e1cd731e072efd7497f0b001458690b8b6993ef061c571d7bf463bdb",
+    "deco": "9.960069810399032164",
+    "note": "buy succeeded in deploy run; sell leg completed after stale RPC read"
+  },
+  "reserves": {
+    "deco": "9990.039930189600967836",
+    "base": "0.001001"
+  },
+  "burnerBalance": "0.003996022618181917",
+  "roundSize": "0.000001"
+}
